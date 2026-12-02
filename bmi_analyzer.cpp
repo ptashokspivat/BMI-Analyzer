@@ -83,7 +83,7 @@ int main(){
         condition = analisis_bmi(bmi);
 
         for (int i = 0; i < 4; ++i) {
-            if (out[i].kondisi == condition) { //SEARCHING KONDISI DARI STRUCT
+            if (out[i].kondisi == condition) { //SEARCHING KONDISI DARI STRUCT (LINEAR SEARCH)
                 cout << '\n' << "================= ANALISIS BMI =================" << '\n';
                 cout << "[A] BMI: "<< bmi << '\n';
                 cout << "[B] KONDISI: " << out[i].kondisi << '\n';
